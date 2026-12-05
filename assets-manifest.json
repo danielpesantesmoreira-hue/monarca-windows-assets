@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "product": "monarca-windows-assets",
+  "release": "v0.1.0",
+  "assets": [
+    {
+      "id": "launcher-visuals-preview",
+      "file": "monarca-assets-preview.zip",
+      "download_url": "https://github.com/danielpesantesmoreira-hue/monarca-windows-assets/releases/download/v0.1.0/monarca-assets-preview.zip",
+      "size_bytes": 12344491,
+      "sha256": "fd6d1f80bf5795fb196e3ab874e58f36e0b0d7a27b88e0122a898efdca9a7fe9"
+    }
+  ],
+  "note": "Este paquete contiene solo recursos visuales de vista previa del launcher. No contiene GTA San Andreas, SA-MP ni el cliente del juego."
+}
