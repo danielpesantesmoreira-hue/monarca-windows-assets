@@ -1,0 +1,29 @@
+{
+    "version":  "1.0.1",
+    "schema_version":  1,
+    "archive_size_bytes":  1751716847,
+    "package_name":  "Monarca Roleplay - Jogo completo para Windows",
+    "parts":  [
+                  {
+                      "archive_size_bytes":  1751716847,
+                      "archive_sha256":  "30c994d7db19dcdbe5fb08aa3a25840b98011ffc30c333a0791ad2306e797352",
+                      "file":  "monarca-client-part1.zip",
+                      "archive_url":  "https://github.com/danielpesantesmoreira-hue/monarca-windows-assets/releases/download/v1.0.0/monarca-client-part1.zip"
+                  },
+                  {
+                      "archive_size_bytes":  2048505867,
+                      "archive_sha256":  "67320a217826d11db24e9124c334adf61725fc39df74780b837e15bd6afda781",
+                      "file":  "monarca-client-part2.zip",
+                      "archive_url":  "https://github.com/danielpesantesmoreira-hue/monarca-windows-assets/releases/download/v1.0.0/monarca-client-part2.zip"
+                  },
+                  {
+                      "archive_size_bytes":  33270484,
+                      "archive_sha256":  "8aec3f7e7d39bcd804b2c5bcfb8ad9f790989d8fd914cfdd1b3d780cbec15347",
+                      "file":  "monarca-client-part3.zip",
+                      "archive_url":  "https://github.com/danielpesantesmoreira-hue/monarca-windows-assets/releases/download/v1.0.0/monarca-client-part3.zip"
+                  }
+              ],
+    "archive_sha256":  "30c994d7db19dcdbe5fb08aa3a25840b98011ffc30c333a0791ad2306e797352",
+    "product":  "monarca-windows-game",
+    "archive_url":  "https://github.com/danielpesantesmoreira-hue/monarca-windows-assets/releases/download/v1.0.0/monarca-client-part1.zip"
+}
